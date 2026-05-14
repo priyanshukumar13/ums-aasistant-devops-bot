@@ -1,0 +1,6 @@
+.venv
+profiles
+**pycache**
+.env
+.git
+.vscode
